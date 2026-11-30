@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon World | Modern Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loader-wrapper">
+        <div class="pokeball"></div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">Poké<span>Modern</span></div>
+            <div class="search-container">
+                <input type="text" id="pokemon-search" placeholder="Cerca il tuo Pokémon...">
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1 class="animate-pop">Esplora il Mondo Pokémon</h1>
+            <p>Un'esperienza moderna, animata e interattiva.</p>
+            <div class="floating-icons">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/poke-ball.png" alt="Pokeball" class="float-1">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ultra-ball.png" alt="Ultraball" class="float-2">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/master-ball.png" alt="Masterball" class="float-3">
+            </div>
+        </section>
+
+        <section id="pokemon-container" class="pokemon-grid">
+            <!-- I Pokémon verranno caricati qui via JS -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 PokéModern - Made with ❤️ for Pokémon Fans</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
